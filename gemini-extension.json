@@ -1,0 +1,10 @@
+{
+  "name": "vaiz",
+  "version": "1.0.0",
+  "description": "Manage Vaiz tasks, boards, documents, milestones, automations, AI agents, analytics, and team knowledge from Gemini CLI.",
+  "mcpServers": {
+    "vaiz": {
+      "httpUrl": "https://api.vaiz.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "vaiz": {
+      "serverUrl": "https://api.vaiz.com/mcp"
+    }
+  }
+}
