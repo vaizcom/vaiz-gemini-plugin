@@ -9,7 +9,7 @@ Tasks live on boards; boards belong to projects. A task is identified either by 
 
 ## Prerequisite
 
-The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected through the installed Vaiz plugin and authorized with OAuth. If tools are missing or return an authorization error, in Gemini CLI run `/mcp auth vaiz`; in Antigravity CLI run `/mcp`, select **vaiz**, and choose **Authenticate**; in the Antigravity app open **Plugins** → **Vaiz** → **Accounts** and click **Sign in**; in the Antigravity IDE click **Authenticate** next to Vaiz in the MCP server list.
+The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected through the installed Vaiz plugin and authorized with OAuth. If tools are missing or return an authorization error, in Gemini CLI run `/mcp auth vaiz`; in Antigravity CLI run `/plugin`, expand **vaiz** under **Installed**, and choose **Sign in**; in the Antigravity app open **Plugins** → **Vaiz** → **Accounts** and click **Sign in**; in the Antigravity IDE click **Authenticate** next to Vaiz in the MCP server list.
 
 The host adds its own prefix to Vaiz tool names, built from the plugin and server name (for example `mcp_vaiz_query_tasks`), and the prefix differs between Gemini CLI and Antigravity. Match tool names case-insensitively and by the tool suffix (`query_tasks`, `show_tasks`, …), not by an exact prefix. If the host loads tools on demand, a Vaiz tool that is not in the current tool list is not missing — look for it with the host's tool search (for example `Vaiz query_tasks`) before concluding it is unavailable. Work with Vaiz only through these tools: do not open app.vaiz.com in a browser or drive the Vaiz desktop app with computer use instead.
 

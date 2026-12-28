@@ -12,7 +12,7 @@ Looking for another client? See the [Claude plugin](https://github.com/vaizcom/v
 agy plugin install https://github.com/vaizcom/vaiz-gemini-plugin
 ```
 
-Then sign in. In Antigravity CLI run `/mcp`, select **vaiz**, and choose **Authenticate**. In the Antigravity app, open **Plugins** → **Vaiz** → **Accounts** and click **Sign in**. In the Antigravity IDE, click **Authenticate** next to Vaiz in the MCP server list.
+Then sign in. In Antigravity CLI run `/plugin`, expand **vaiz** under **Installed**, and choose **Sign in**. In the Antigravity app, open **Plugins** → **Vaiz** → **Accounts** and click **Sign in**. In the Antigravity IDE, click **Authenticate** next to Vaiz in the MCP server list.
 
 ## Install in Gemini CLI
 
